@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typewriter Animation</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: white;
+    }
+
+    .typewriter h1 {
+      overflow: hidden;
+      white-space: nowrap;
+      width: 0;
+      font-size: 30px;
+      color: tomato;
+      animation: typing 5s steps(111) infinite
+                 
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    
+  </style>
+</head>
+
+<body>
+  <div class="typewriter">
+    <h1>Hello, R creation,This is a typewriter animation From Tanbir...</h1>
+  </div>
+</body>
+</html>
